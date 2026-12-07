@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apna Online Jan Seva Kendra</title>
+<style>
+:root{--navy:#102a43;--blue:#1769aa;--sky:#eaf5ff;--gold:#f4b942;--ink:#243b53;--muted:#627d98;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;color:var(--ink);background:#f6f9fc;line-height:1.55}
+header{background:var(--navy);color:white;padding:14px 5%;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{font-size:1.2rem;font-weight:800}.brand small{display:block;font-size:.76rem;font-weight:400;color:#c9e2f5}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-size:.94rem}
+.hero{padding:62px 6%;background:linear-gradient(120deg,#eaf5ff,#fff7e5);display:grid;grid-template-columns:1.4fr .8fr;gap:30px;align-items:center}
+.hero h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.15;color:var(--navy);margin:0 0 14px}.hero p{max-width:650px;color:#486581}
+.btn{display:inline-block;background:var(--blue);color:white;border:0;border-radius:9px;padding:11px 17px;text-decoration:none;font-weight:700;cursor:pointer}.btn.gold{background:var(--gold);color:#182b40}.hero-card,.panel,.service{background:white;border-radius:16px;padding:22px;box-shadow:0 8px 28px #102a4310}
+.hero-card strong{font-size:1.15rem;color:var(--navy)}.hero-card ul{padding-left:20px;margin-bottom:0}
+section{padding:48px 6%}h2{color:var(--navy);margin:0 0 8px;font-size:1.8rem}.sub{color:var(--muted);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{border:1px solid #e5edf5}.service .ico{font-size:1.6rem}.service h3{margin:8px 0 4px;color:var(--navy)}.service p{margin:0;color:var(--muted);font-size:.93rem}
+.login-wrap{background:var(--sky)}.login-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel h3{margin:0 0 14px;color:var(--navy)}
+label{display:block;font-weight:650;font-size:.9rem;margin:12px 0 5px}input,select,textarea{width:100%;padding:11px;border:1px solid #cbd8e5;border-radius:8px;font:inherit;background:white}form .btn{margin-top:14px;width:100%}
+.note{font-size:.83rem;color:var(--muted);background:#fff8e6;border-left:4px solid var(--gold);padding:10px 12px;border-radius:5px;margin-top:14px}
+footer{background:var(--navy);color:#d9e8f5;padding:28px 6%;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer strong{color:white}
+#message{margin-top:10px;color:#17633b;font-weight:650}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:42px 5%}.grid{grid-template-columns:1fr 1fr}.login-grid{grid-template-columns:1fr}section{padding:38px 5%}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}nav{gap:12px}}
+</style></head>
+<body>
+<header><div class="brand">🏛️ अपना ऑनलाइन जन सेवा केंद्र<small>आपकी डिजिटल सेवाएँ, आपके पास</small></div>
+<nav><a href="#home">होम</a><a href="#services">सेवाएँ</a><a href="#login">लॉगिन</a><a href="#contact">संपर्क</a></nav></header>
+<main>
+<section class="hero" id="home"><div><h1>सरकारी और ऑनलाइन सेवाएँ अब एक ही जगह</h1><p>अपना ऑनलाइन जन सेवा केंद्र में आपका स्वागत है। फॉर्म आवेदन, बिल भुगतान और डिजिटल सेवाओं के लिए हमसे संपर्क करें।</p><a class="btn" href="#services">सेवाएँ देखें</a> <a class="btn gold" href="#login">लॉगिन करें</a></div>
+<div class="hero-card"><strong>संतोष कुमार</strong><p>जन सेवा केंद्र संचालक</p><ul><li>सरल आवेदन सहायता</li><li>स्पष्ट प्रक्रिया और मार्गदर्शन</li><li>ग्राहक अनुरोध की सुविधा</li></ul></div></section>
+<section id="services"><h2>हमारी सेवाएँ</h2><p class="sub">नीचे दी गई सेवाओं के लिए केंद्र से जानकारी और आवेदन सहायता प्राप्त करें। उपलब्धता सरकारी पोर्टल और पात्रता पर निर्भर है।</p>
+<div class="grid">
+<div class="service"><div class="ico">🪪</div><h3>आधार सेवाएँ</h3><p>आधार अपडेट/डाउनलोड संबंधी मार्गदर्शन और अधिकृत केंद्र की जानकारी।</p></div>
+<div class="service"><div class="ico">💳</div><h3>पैन कार्ड</h3><p>नया पैन आवेदन और सुधार के लिए सहायता।</p></div>
+<div class="service"><div class="ico">📄</div><h3>आय, जाति, निवास प्रमाणपत्र</h3><p>प्रमाणपत्र आवेदन और दस्तावेज़ प्रक्रिया में सहायता।</p></div>
+<div class="service"><div class="ico">❤️</div><h3>आयुष्मान भारत कार्ड</h3><p>पात्रता जाँच और कार्ड संबंधी मार्गदर्शन।</p></div>
+<div class="service"><div class="ico">💡</div><h3>बिजली बिल भुगतान</h3><p>बिजली बिल देखने और भुगतान में सहायता।</p></div>
+<div class="service"><div class="ico">🧾</div><h3>सरकारी योजनाएँ व फॉर्म</h3><p>विभिन्न सरकारी योजनाओं की जानकारी और ऑनलाइन आवेदन सहायता।</p></div>
+<div class="service"><div class="ico">🏦</div><h3>बैंकिंग/डीबीटी सहायता</h3><p>उपलब्ध अधिकृत सेवाओं के बारे में जानकारी और मार्गदर्शन।</p></div>
+<div class="service"><div class="ico">🎓</div><h3>छात्रवृत्ति व प्रवेश फॉर्म</h3><p>स्कॉलरशिप, परीक्षा और प्रवेश फॉर्म भरने में सहायता।</p></div>
+<div class="service"><div class="ico">🖨️</div><h3>प्रिंट, स्कैन व फोटोकॉपी</h3><p>दस्तावेज़ प्रिंट, स्कैन और डिजिटल प्रति संबंधी सुविधा।</p></div>
+<div class="service"><div class="ico">🚗</div><h3>वाहन/ई-चालान जानकारी</h3><p>ई-चालान, वाहन दस्तावेज़ और ऑनलाइन सेवाओं का मार्गदर्शन।</p></div>
+<div class="service"><div class="ico">📱</div><h3>मोबाइल/DTH रिचार्ज</h3><p>उपलब्ध ऑपरेटरों के रिचार्ज में सहायता।</p></div>
+<div class="service"><div class="ico">📝</div><h3>ऑनलाइन आवेदन व रिज्यूमे</h3><p>ऑनलाइन फॉर्म, टाइपिंग और बायोडाटा बनाने में सहायता।</p></div>
+</div></section>
+<section class="login-wrap" id="login"><h2>लॉगिन पैनल</h2><p class="sub">ग्राहक अपना अनुरोध भेज सकते हैं। संचालक के लिए अलग एडमिन प्रवेश रखा गया है।</p>
+<div class="login-grid">
+<div class="panel"><h3>👤 ग्राहक लॉगिन / अनुरोध</h3><form id="customerForm"><label>मोबाइल नंबर</label><input required inputmode="numeric" pattern="[0-9]{10}" placeholder="10 अंकों का मोबाइल नंबर"><label>पासवर्ड</label><input required type="password" placeholder="पासवर्ड"><label>कौन-सी सेवा चाहिए?</label><select required><option value="">सेवा चुनें</option><option>आधार सेवाएँ</option><option>पैन कार्ड</option><option>आय/जाति/निवास</option><option>आयुष्मान कार्ड</option><option>बिजली बिल</option><option>अन्य सरकारी फॉर्म</option><option>अन्य सेवा</option></select><button class="btn" type="submit">आगे बढ़ें</button></form><div id="message"></div></div>
+<div class="panel"><h3>🔐 एडमिन लॉगिन</h3><form id="adminForm"><label>एडमिन यूज़र आईडी</label><input required placeholder="यूज़र आईडी"><label>पासवर्ड</label><input required type="password" placeholder="पासवर्ड"><button class="btn" type="submit">एडमिन लॉगिन</button></form><p class="note">यह अभी वेबसाइट का डिज़ाइन/डेमो है। असली लॉगिन, ग्राहक खाते और एडमिन डैशबोर्ड चालू करने के लिए सुरक्षित सर्वर, डेटाबेस और OTP/पासवर्ड व्यवस्था जोड़नी होगी।</p></div>
+</div></section>
+<section id="contact"><h2>संपर्क करें</h2><p class="sub">अपनी सेवा या आवेदन के बारे में जानकारी के लिए केंद्र से संपर्क करें।</p><div class="panel"><p><strong>केंद्र संचालक:</strong> संतोष कुमार</p><p><strong>मोबाइल:</strong> <span>अपना 10 अंकों का नंबर यहाँ जोड़ें</span></p><p><strong>पता:</strong> अपना पूरा पता यहाँ जोड़ें</p><p><strong>समय:</strong> सोमवार–शनिवार, सुबह 9 बजे से शाम 6 बजे तक (बदल सकते हैं)</p></div></section>
+</main><footer><div><strong>अपना ऑनलाइन जन सेवा केंद्र</strong><br>विश्वसनीय डिजिटल सेवा सहायता</div><div>© 2026 अपना ऑनलाइन जन सेवा केंद्र</div></footer>
+<script>
+document.getElementById('customerForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('message').textContent='यह डेमो फॉर्म है। असली अनुरोध जमा करने के लिए बैकएंड जोड़ना बाकी है।';});
+document.getElementById('adminForm').addEventListener('submit',e=>{e.preventDefault();alert('एडमिन लॉगिन अभी डेमो है। सुरक्षित सर्वर लॉगिन जोड़ना बाकी है।');});
+</script></body></html>
